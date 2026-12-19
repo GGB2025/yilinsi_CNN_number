@@ -1,0 +1,70 @@
+{
+  "ip/dsi_tx/dsi_tx.sv": {
+    "sha256": "acd5d58ea0bdc4f90c47cd4b6b03a912b2650a34d7f8529d612b8f75827787c1",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/dsi_tx.sv"
+  },
+  "ip/dsi_tx/dsi_tx_define.svh": {
+    "sha256": "07616c7afd3b3ba9ce203b1e38c864bf66f63013ddbf2c388ae19313dc5e0d9d",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/dsi_tx_define.svh"
+  },
+  "ip/dsi_tx/dsi_tx_define.vh": {
+    "sha256": "f24bf85c429ce6b48da786924c16e52cfbda9f8910bff58e135617ccf6404688",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/dsi_tx_define.vh"
+  },
+  "ip/dsi_tx/dsi_tx_tmpl.sv": {
+    "sha256": "bc4071fa3229c443c865889bde7fcc6a6c2c364f012cc5162b164f0d3eb14e79",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/dsi_tx_tmpl.sv"
+  },
+  "ip/dsi_tx/dsi_tx_tmpl.v": {
+    "sha256": "c2419a773c60ac4ce124c79b69d0248ed6abdd8255fe018625a6783172fd1743",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/dsi_tx_tmpl.v"
+  },
+  "ip/dsi_tx/dsi_tx_tmpl.vhd": {
+    "sha256": "4118182e46c1ef1adc1a2e064166d2305632beba3615a7573880bde2f9bfc5b1",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/dsi_tx_tmpl.vhd"
+  },
+  "ip/dsi_tx/ipm/component.pickle": {
+    "sha256": "c2f48b3586aa1204d5700ff6ef6889d6ba4afba60a3ffd6010ea5e263568d2db",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/ipm/component.pickle"
+  },
+  "ip/dsi_tx/ipm/graph.pickle": {
+    "sha256": "16cfdd6cf55572120e806c88800f98d36ce95cd352f7dbb8ea2e4636cbf7c501",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/ipm/graph.pickle"
+  },
+  "ip/dsi_tx/settings.json": {
+    "sha256": "8e59f10ee7a952aa82bf810188ca7287728b9b73cd57d0e48a4815de307750ef",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/ip/dsi_tx/settings.json"
+  },
+  "rtl/dsi_tx/dsi_tx_top.v": {
+    "sha256": "4be3dc030da7f2c9351ef76bd1159740260d2b3b53dac619a8ad76f2d088529c",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/rtl/dsi_tx/dsi_tx_top.v"
+  },
+  "rtl/edge/key_debounce.v": {
+    "sha256": "3db7c59ac1a21834e35c60b6e3da7e27e01f0d5f894a475216ca4e05351d38b0",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/rtl/edge/key_debounce.v"
+  },
+  "rtl/menu/menu_control.v": {
+    "sha256": "0debac2e122af76ef0a56b6f227fa9d4ee72292bd2f477e22a32e960dce5b12a",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/rtl/menu/menu_control.v"
+  },
+  "rtl/menu/menu_video.v": {
+    "sha256": "e334e9e0fa329ced6bdfda3396d38ebfc34ec61375091a290ae84091c2a4d99e",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/rtl/menu/menu_video.v"
+  },
+  "rtl/menu/shape_measure_mm.v": {
+    "sha256": "51144ba6deb7f8fb468e9086e7759a80cd869ebe596ac88150599be2d36db4dd",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/rtl/menu/shape_measure_mm.v"
+  },
+  "rtl/mipi_config/panel_config.v": {
+    "sha256": "65106f2a94983eb9403042f1bdc235192e1cc762120babc7d1005aee8d7295fa",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/rtl/mipi_config/panel_config.v"
+  },
+  "rtl/nn/tb_nn_menu_vote.v": {
+    "sha256": "100c7fe46183491fa638828b5945ed5ff0ae4011c43d88cf12406758ad81cd2e",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/rtl/nn/tb_nn_menu_vote.v"
+  },
+  "rtl/ocr/digit_mailbox.v": {
+    "sha256": "1ecb2f819adbbf3c95c5dc5b0cc0d926a44927c3b67a857e6fddbb346db93b3f",
+    "archive": "analysis/nn_hdmi_only_20261216/archive/rtl/ocr/digit_mailbox.v"
+  }
+}

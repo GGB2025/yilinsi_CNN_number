@@ -1,0 +1,13 @@
+{
+  "seed": 20261215,
+  "epochs_a": 24,
+  "epochs_b": 16,
+  "batch": 256,
+  "threads": 4,
+  "open_training": 55000,
+  "internal_validation": 5000,
+  "real_training": 135,
+  "real_fraction": 0.25,
+  "augmentation": "bbox recrop; extent18..22; shift\u00b12; rotate\u00b115deg; shear\u00b10.1; morph; erase; noise; raw camera direction preserved",
+  "checkpoint_selection": "internal MNIST validation loss only; no real test input or labels"
+}

@@ -1,0 +1,55 @@
+# Efinity build outputs and working directories
+/outflow_*/
+/work_*/
+
+# Local tool/build artifacts
+*.vdb
+*.vdb.*
+*.netlist
+*.prevpr.v
+*.prevpr.vdb
+*.map.v
+*.place
+*.route
+*.pt
+*.lbf
+*.clstdb
+*.clstmap
+*.dsgnlib
+*.interface.csv
+*.interface.io
+*.pinout.csv
+*.pinout.rpt
+*.timing.rpt
+*.troutingtraces
+
+# Python cache / OS files
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+
+# Downloaded neural-network datasets (including partial downloads)
+/nn_train/datasets/
+
+# Local NN RTL simulator dependencies and generated work files
+/analysis/nn_v2_rtl/tools/
+/analysis/nn_v2_rtl/pylibs/
+/analysis/nn_v2_rtl/modelsim/
+/analysis/nn_v2_rtl/*.vvp
+/analysis/nn_v2_rtl/public_ip_interfaces/
+/analysis/nn_v2_rtl/resizer/
+
+# Team experiments and verified fixtures
+!nn_train/*.pt
+!nn_train/exp_v2_spatial/*.pt
+!/analysis/nn_v2_rtl/resizer/
+*.vvp
+.venv/
+/nn_train/runs/
+.env
+.env.*
+/outflow/
+*.bit
+*.hex
+/nn_train/run_*/

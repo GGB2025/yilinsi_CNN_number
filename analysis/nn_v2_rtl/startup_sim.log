@@ -1,0 +1,2 @@
+PASS camera_recovery DDR-before-sensor, settle-before-I2C, frame-timeout retry, HDMI colorbar until active frame, RUN preserved on display interruption
+rtl/nn/tb_camera_startup_nn.v:21: $finish called at 1000000 (1ps)

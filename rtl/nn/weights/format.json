@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "architecture": "12-24-24, floor MaxPool x3, CHW flatten216, FC10; NO global pooling",
+  "weights": "OIHW, FC OI; signed int8 2-hex-digit two complement",
+  "bias": "int32 8-hex-digit two complement",
+  "activation": "uint8 CHW, x fastest; zero point0",
+  "requant": "signed int32 acc*M, arithmetic shift (floor), clip0..255; per-channel M/shift; no rounding offset",
+  "pool": "2x2 stride2 FLOOR, including 7x7 ->3x3; row6/col6 discarded",
+  "flatten": "24x3x3 CHW ->216; no global average/sum, no reciprocal constants",
+  "fc": "raw signed int32 comparable common-scale logits; argmax lowest-index tie; margin top1-top2",
+  "dropout": "training-only 0.15; absent at inference",
+  "preprocessing": "nn_train/exp_v2_spatial/preprocessing_spec.json",
+  "quantization": "nn_train/exp_v2_spatial/quantization.json"
+}

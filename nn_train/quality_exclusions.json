@@ -1,0 +1,49 @@
+{
+  "rule": "before training; no model predictions; C=10/14 must each yield 1 bbox, IoU with C=12 >=0.85",
+  "excluded": [
+    {
+      "source": "nn_train/real_photos/0/19.jpg",
+      "label": 0,
+      "split": "train",
+      "reasons": [
+        "offset=10: 3 candidates (paper texture or fragmentation)"
+      ]
+    },
+    {
+      "source": "nn_train/real_photos/0/20.jpg",
+      "label": 0,
+      "split": "train",
+      "reasons": [
+        "offset=10: 2 candidates (paper texture or fragmentation)"
+      ]
+    },
+    {
+      "source": "nn_train/real_photos/1/11.jpg",
+      "label": 1,
+      "split": "train",
+      "reasons": [
+        "offset=14: bbox IoU below 0.85 (unstable cut)"
+      ]
+    },
+    {
+      "source": "nn_train/real_photos/5/4.jpg",
+      "label": 5,
+      "split": "train",
+      "reasons": [
+        "offset=14: bbox IoU below 0.85 (unstable cut)"
+      ]
+    },
+    {
+      "source": "nn_train/real_photos/5/12.jpg",
+      "label": 5,
+      "split": "train",
+      "reasons": [
+        "offset=10: bbox IoU below 0.85 (unstable cut)"
+      ]
+    }
+  ],
+  "counts": {
+    "train": 135,
+    "test": 60
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "policy_set_before_v2_test_evaluation": true,
+  "meaning_of_clear_practical_improvement": "MNIST >= V1 + 0.30 percentage points (30/10000 more correct), real >= V1 + 5.00 percentage points (3/60 more correct). This is an engineering promotion rule, not a claim of statistical significance.",
+  "mnist_min_additional_correct": 30,
+  "real_min_additional_correct": 3,
+  "required_checks": ["all layers bit-exact NumPy int32 versus Torch int64 on all 60 real test inputs", "QAT forward bit-exact in eval mode", "all signed int32 MAC/multiply/margin worst-case bounds", "all candidate mem tensors and Golden bundles roundtrip", "V1 experiment, original photos and protected RTL/project files SHA-256 unchanged"],
+  "on_failure": "Keep candidates only under this V2 experiment. Do not change rtl/nn/weights or rtl/nn/sim_golden.",
+  "on_success": "Back up V1 hardware under this experiment, then publish verified candidates to the two authorized rtl/nn directories."
+}

@@ -1,0 +1,7 @@
+# Source, fixtures and ROMs are byte-hashed by the FPGA release gate.
+* -text
+*.jpg binary
+*.png binary
+*.pt binary
+*.npz binary
+*.pickle binary

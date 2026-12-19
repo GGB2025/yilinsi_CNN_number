@@ -1,0 +1,44 @@
+[
+  {
+    "source": "nn_train/real_photos/4/2.jpg",
+    "label": 4,
+    "pred": 5,
+    "margin": 306
+  },
+  {
+    "source": "nn_train/real_photos/5/6.jpg",
+    "label": 5,
+    "pred": 3,
+    "margin": 379
+  },
+  {
+    "source": "nn_train/real_photos/6/1.jpg",
+    "label": 6,
+    "pred": 8,
+    "margin": 595
+  },
+  {
+    "source": "nn_train/real_photos/6/5.jpg",
+    "label": 6,
+    "pred": 5,
+    "margin": 109
+  },
+  {
+    "source": "nn_train/real_photos/7/5.jpg",
+    "label": 7,
+    "pred": 5,
+    "margin": 875
+  },
+  {
+    "source": "nn_train/real_photos/7/9.jpg",
+    "label": 7,
+    "pred": 0,
+    "margin": 94
+  },
+  {
+    "source": "nn_train/real_photos/7/11.jpg",
+    "label": 7,
+    "pred": 2,
+    "margin": 115
+  }
+]

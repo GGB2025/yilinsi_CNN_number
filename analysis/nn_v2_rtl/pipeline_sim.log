@@ -1,0 +1,3 @@
+PASS preview store 0/1/3/10/0: every pixel, independent slots, prior front retained, write backpressure, simultaneous VS/publish and atomic bank/count epoch
+PASS end-to-end CCL: RGB -> previous-frame tiles -> sync morphology -> bbox -> V2 OR/dilate -> all784 CNN bytes and sync preview bits -> digit1/margin34025/BCDff; 0/1/3/10 slot ownership/VSYNC tests; OFF cancel
+rtl/nn/tb_nn_digit_pipeline.v:48: $finish called at 22559720000 (1ps)

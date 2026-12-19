@@ -1,0 +1,47 @@
+{
+  "rtl/frame_buffer/frame_buffer.v": {
+    "reason": "Declare existing scalar/status nets; remove unused high tx_vin bits; tie i_hs, which the unchanged frame_info_det never reads.",
+    "before": "dd6c648c4171375ebd197a6675dbd1b74d38b5994c8bb36899a67a162678f078",
+    "after": "c323d85cf14516d584e9c2b039c6617abba9ecc4b4ad32242ed836f930f88db5"
+  },
+  "rtl/frame_buffer/ddr_buffer.v": {
+    "reason": "Explicitly retain the same low 25 burst-length bits as the original port truncation.",
+    "before": "aa37ec3c7dee9d747c45e528f75503b2bf44fa92ef2bad32d1c9f88924680ddb",
+    "after": "cba196bb063ff25bf59d1e4f520fb60849801e33824d5f48cd64b99b0d3e9224"
+  },
+  "rtl/frame_buffer/ddr_wr_buffer.v": {
+    "reason": "Make existing 32-bit integer addition explicit inside a concatenation; removes nonstandard unsized syntax.",
+    "before": "b42a2b188bc1a93f4b1e8daf43051c370e1e61024a57aaa894523b9e3ba96839",
+    "after": "6d35842c9d0380a2e8c154af0aaff81f01ac259a74d66105dc205c793c9d9a0f"
+  },
+  "rtl/frame_buffer/ddr_rd_buffer.v": {
+    "reason": "Declare the already-driven scalar start pulse; no driver/expression change.",
+    "before": "711d99275cb984b2aa84b47248c7d5b55b99a9ce852044cefb8ce7f5388a5ab0",
+    "after": "0f961e066f2557113c1099bce1fb69885cbe8b534734b0043f4c22c8cb5237ae"
+  },
+  "rtl/frame_buffer/par2ser_parse.v": {
+    "reason": "Explicit identical low 26-bit length slice in the 16-bit raw-video branch.",
+    "before": "315a7f6c7bd9fbfb394e4ee0487d8e6e155e0f3fc37c8876c8620aa2546c084e",
+    "after": "22fe488ebc27c19543bb1299f4863c2f05bf686f783c637b380e75e56ce57c84"
+  },
+  "rtl/frame_buffer/data_tx.v": {
+    "reason": "Capture full FIFO count port then feed unchanged low bits to original logic; no count/control behavior change.",
+    "before": "5dc2cf6ba15ea207b79cb31d49b51a78ee0c2c8446811e714ac8f6916e2a1ad8",
+    "after": "3ee90fe2f1ff98fc46cddb9501c18dd2eeaf9090178341aa29633aa229517fe6"
+  },
+  "rtl/cam_i2c_ctrl/i2c/i2c_master_ctrl_top.v": {
+    "reason": "Declare unused IRQ output wire explicitly; camera I2C configuration and sequencing unchanged.",
+    "before": "8f7a62c359727cdaf4df5d5018cb631b32ce4ee33f77ca4cb9eab23f59c79686",
+    "after": "771ef9c1b64324864cd8b77f85fb203d0a51ad2daf9e4ad5eec75f877ff9804f"
+  },
+  "rtl/dsi_tx/dsi_tx_top.v": {
+    "reason": "Make all existing zero extensions explicit at panel/IP inputs; initialization registers, resets, delays and pixel mapping unchanged.",
+    "before": "08f515dac7498d98831ccacea9d25f33259e35962d256dd38ccdece0904a7361",
+    "after": "4be3dc030da7f2c9351ef76bd1159740260d2b3b53dac619a8ad76f2d088529c"
+  },
+  "rtl/dvi_tx/Sc_Fifo_Slr8.v": {
+    "reason": "Remove empty module parameter syntax; following legacy parameter declarations remain untouched.",
+    "before": "6dc746e307436d3b6f0881e24b654a349fceeda4ca76025fdc4c310c1d47c9e6",
+    "after": "45fd9f4a765fd242cb8afc63d9b38d154699198365a5d05bf8624581043ef2b6"
+  }
+}

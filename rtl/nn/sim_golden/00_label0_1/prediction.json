@@ -1,0 +1,105 @@
+{
+  "source": "D:\\yilinsi_work\\ED (2)\\number\\0\\1.jpg",
+  "sha256": "adea184a7b2611e08e4176df1f858d95c01a903cb988f938f8952409b44484bc",
+  "label": 0,
+  "prediction": 0,
+  "margin": 29709,
+  "logits": [
+    38994,
+    -84948,
+    3198,
+    -9001,
+    -28882,
+    -12950,
+    9285,
+    -12657,
+    -4491,
+    5306
+  ],
+  "files": {
+    "conv1_acc": {
+      "shape": [
+        12,
+        28,
+        28
+      ],
+      "sha256": "e8ac0b21221dfaaf9cbc6db274f3a0a31396bed483a5664295743cd403867ceb"
+    },
+    "conv1": {
+      "shape": [
+        12,
+        28,
+        28
+      ],
+      "sha256": "2092de548489579684388f1a3140913b77013478b18b04d15404dd995709e372"
+    },
+    "pool1": {
+      "shape": [
+        12,
+        14,
+        14
+      ],
+      "sha256": "751197ff7b6905e4c67b6d3ee7a6f93d6adf861a90526d98c86984a3592373ae"
+    },
+    "conv2_acc": {
+      "shape": [
+        24,
+        14,
+        14
+      ],
+      "sha256": "4e8deb0db00f1167c050869662b5c41b9ecbd2ce821db99088f07a199458d031"
+    },
+    "conv2": {
+      "shape": [
+        24,
+        14,
+        14
+      ],
+      "sha256": "3e9a8145a02b2bf772f38df17298e94ff194d911e5ca06a5ba6b37eaef7995eb"
+    },
+    "pool2": {
+      "shape": [
+        24,
+        7,
+        7
+      ],
+      "sha256": "08393cae192c653e0b784a4ed884d99d82d5e9c1f50db72a33f0c708b6e5eacd"
+    },
+    "conv3_acc": {
+      "shape": [
+        24,
+        7,
+        7
+      ],
+      "sha256": "977e10b26939008aeef3b6997d669d2f28578c578421b585f380d96fffae15ae"
+    },
+    "conv3": {
+      "shape": [
+        24,
+        7,
+        7
+      ],
+      "sha256": "474198690f8e39c892055d47c7c05e0e6f67f1acd72fca6285af2f4f0df38e00"
+    },
+    "pool3": {
+      "shape": [
+        24,
+        3,
+        3
+      ],
+      "sha256": "31cd6abf95a3537ad5584e134eb5120be330a267aec169901c5bc60902fe36a1"
+    },
+    "flatten": {
+      "shape": [
+        216
+      ],
+      "sha256": "12c01d443fe1ace292737e5ed75474cfcaddd806b99777b92516e1087267964e"
+    },
+    "fc": {
+      "shape": [
+        10
+      ],
+      "sha256": "a8d8fae0bf15236988df0ee9f0507ca23d04cc18c39e4e57474f39a28198e9a7"
+    }
+  }
+}

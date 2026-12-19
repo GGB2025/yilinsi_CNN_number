@@ -1,0 +1,21 @@
+{
+  "selection_split": "original V1/V2 140 training originals only",
+  "n": 140,
+  "tile": 32,
+  "offset": 12,
+  "method": "bilinear4",
+  "scores": {
+    "mean4": {
+      "single": 132,
+      "correct": 131
+    },
+    "bilinear4": {
+      "single": 140,
+      "correct": 140
+    },
+    "max4": {
+      "single": 126,
+      "correct": 107
+    }
+  }
+}

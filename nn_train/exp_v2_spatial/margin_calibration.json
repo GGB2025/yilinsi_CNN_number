@@ -1,0 +1,10 @@
+{
+  "source": "V1-identical 5000-example internal MNIST holdout; never real test",
+  "recommendation": {
+    "threshold": 8565,
+    "accepted": 4813,
+    "coverage": 0.9626,
+    "accuracy": 0.9950135050903802,
+    "target_accuracy": 0.995
+  }
+}

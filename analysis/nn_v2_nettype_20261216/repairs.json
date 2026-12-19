@@ -1,0 +1,12 @@
+{
+  "rtl/ddr3_controller/axi4_bus_ctl/axi4_bus_ctl.v": {
+    "before": "e908d8045fe2332a1740f3aca0226b5fe0bf4d03e25b040fe0f32015d573ad5b",
+    "after": "4e8b267480635027c91132d6f13c67ccd088791b836a8766bf80252820c5f5c4",
+    "only_nettype_directives_changed": true
+  },
+  "rtl/ti60f225_oob_top.v": {
+    "before": "dee28a59cc8a6ea19a19925a820deaa592e110a744935694827d8b2b8770491c",
+    "after": "f2a48b8d0854e598d12a02d3469d3e275554e72b75d59399f9b86a860d4f4790",
+    "only_nettype_directives_changed": true
+  }
+}

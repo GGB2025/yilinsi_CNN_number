@@ -1,0 +1,194 @@
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc15' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc12' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc9' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc7' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc14' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc13' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc11' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc10' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc8' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc6' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc4' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vsync_vc5' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'vcx' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc8' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc12' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc7' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc10' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc13' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc4' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc11' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc6' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc9' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc15' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc14' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:391:35: warning: output port 'hsync_vc5' has no connection [-Wunconnected-output-port]
+                csi_rx_controller inst_efx_csi2_rx
+                                  ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'awcobuf' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'awapcmd' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'awallstrb' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'awqos' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'arapcmd' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'arqos' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'test_rd_fifo_rddata' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'test_wdata' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'test_rdata' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:555:2: warning: output port 'test_BURST_LEN' has no connection [-Wunconnected-output-port]
+)checker0(
+ ^
+rtl\ti60f225_oob_top.v:629:26: warning: output port 'rdlvl_shift' has no connection [-Wunconnected-output-port]
+ddr3_top                 u_ddr3_top
+                         ^
+rtl\ti60f225_oob_top.v:629:26: warning: output port 'wrlvl_shift' has no connection [-Wunconnected-output-port]
+ddr3_top                 u_ddr3_top
+                         ^
+rtl\ti60f225_oob_top.v:629:26: warning: output port 'ddr_debug_port' has no connection [-Wunconnected-output-port]
+ddr3_top                 u_ddr3_top
+                         ^
+rtl\frame_buffer\ddr_wr_buffer.v:112:5: warning: output port 'DataVal' has no connection [-Wunconnected-output-port]
+  ) u_wr_fifo(   
+    ^
+rtl\frame_buffer\data_tx.v:123:5: warning: output port 'DataVal' has no connection [-Wunconnected-output-port]
+  ) u_rd_fifo(   
+    ^
+  in instance: ti60f225_oob_top.checker0
+rtl\frame_buffer\frame_buffer.v:211:2: warning: output port 'awlock' has no connection [-Wunconnected-output-port]
+)u_ddr_buffer(
+ ^
+  in instance: ti60f225_oob_top.checker0
+rtl\frame_buffer\frame_buffer.v:211:2: warning: output port 'awcobuf' has no connection [-Wunconnected-output-port]
+)u_ddr_buffer(
+ ^
+  in instance: ti60f225_oob_top.checker0
+rtl\frame_buffer\frame_buffer.v:211:2: warning: output port 'awapcmd' has no connection [-Wunconnected-output-port]
+)u_ddr_buffer(
+ ^
+  in instance: ti60f225_oob_top.checker0
+rtl\frame_buffer\frame_buffer.v:211:2: warning: output port 'awallstrb' has no connection [-Wunconnected-output-port]
+)u_ddr_buffer(
+ ^
+  in instance: ti60f225_oob_top.checker0
+rtl\frame_buffer\frame_buffer.v:211:2: warning: output port 'wr_fifo_rd_data_test' has no connection [-Wunconnected-output-port]
+)u_ddr_buffer(
+ ^
+  in instance: ti60f225_oob_top.checker0
+rtl\frame_buffer\frame_buffer.v:211:2: warning: output port 'test_BURST_LEN' has no connection [-Wunconnected-output-port]
+)u_ddr_buffer(
+ ^
+  in instance: ti60f225_oob_top.checker0.u_ddr_buffer
+rtl\frame_buffer\ddr_buffer.v:203:3: warning: output port 'addr_width_test' has no connection [-Wunconnected-output-port]
+  u_ddr_wr_buffer (//_inst
+  ^
+  in instance: ti60f225_oob_top.checker0.u_ddr_buffer
+rtl\frame_buffer\ddr_buffer.v:203:3: warning: output port 'test_BURST_LEN' has no connection [-Wunconnected-output-port]
+  u_ddr_wr_buffer (//_inst
+  ^
+rtl\debayer\debayer_top_2to1.v:70:17: warning: output port 'o_x' has no connection [-Wunconnected-output-port]
+                inst_line_buffer_debayer
+                ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:208:3: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+//<C8><E7><B9><FB>dscl_one Ϊ<B8>ߣ<AC><B5><AB><CA><C7>sSCLΪ<B5><CD>˵<C3><F7><B4>ӻ<FA>delay
+  ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:208:16: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+//<C8><E7><B9><FB>dscl_one Ϊ<B8>ߣ<AC><B5><AB><CA><C7>sSCLΪ<B5><CD>˵<C3><F7><B4>ӻ<FA>delay
+                            ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:208:27: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+//<C8><E7><B9><FB>dscl_one Ϊ<B8>ߣ<AC><B5><AB><CA><C7>sSCLΪ<B5><CD>˵<C3><F7><B4>ӻ<FA>delay
+                                                          ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:289:63: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+                sta_condition <= #1 ~sSDA &  dSDA & sSCL;//sda<CF>½<B5><D1><D8> <C7><D2>SCLΪ<B8>ߵ<E7>ƽ
+                                                              ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:289:73: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+                sta_condition <= #1 ~sSDA &  dSDA & sSCL;//sda<CF>½<B5><D1><D8> <C7><D2>SCLΪ<B8>ߵ<E7>ƽ
+                                                                                            ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:290:63: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+                sto_condition <= #1  sSDA & ~dSDA & sSCL;//sda<C9><CF><C9><FD><D1><D8> <C7><D2>SCLΪ<B8>ߵ<E7>ƽ
+                                                              ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:290:72: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+                sto_condition <= #1  sSDA & ~dSDA & sSCL;//sda<C9><CF><C9><FD><D1><D8> <C7><D2>SCLΪ<B8>ߵ<E7>ƽ
+                                                                                                   ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:356:39: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+                scl_oen <= #1 1'b1;// <D0><U+7B8><C4>λ<D6><C3>
+                                      ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:357:39: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+                sda_oen <= #1 1'b1;// <D0><U+7B8><C4>λ<D6><C3>
+                                      ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:364:39: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+                scl_oen <= #1 1'b1;// <D0><U+7B8><C4>λ<D6><C3>
+                                      ^
+rtl\cam_i2c_ctrl\i2c_master\i2c_master_bit_ctrl.v:365:39: warning: invalid UTF-8 sequence in source text [-Winvalid-source-encoding]
+                sda_oen <= #1 1'b1;// <D0><U+7B8><C4>λ<D6><C3>
+                                      ^
+SLANG full semantic compilation: True
+Top level design units:
+    ti60f225_oob_top
+
+
+Build succeeded: 0 errors, 60 warnings
