@@ -1,7 +1,0 @@
-{
-  "unchanged_V1_original_protected_files": 449,
-  "V1_hardware_files_verified_in_backup": 277,
-  "published_files_equal_candidate": 277,
-  "standalone_numpy_metrics_match": true,
-  "published_mem_to_all20_golden_bit_exact": true
-}

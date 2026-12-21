@@ -1,2 +1,0 @@
-PASS per-slot auto vote, unstable/majority, independent boxes, rejection reset, motion reset and clear
-rtl/nn/tb_nn_vote.v:22: $finish called at 310000 (1ps)

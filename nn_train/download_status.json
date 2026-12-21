@@ -1,4 +1,0 @@
-{
-  "mnist": "downloaded and MD5 verified; 60000 training / 10000 test",
-  "emnist": "unavailable; MNIST only: <HTTPError 403: 'Forbidden'>"
-}

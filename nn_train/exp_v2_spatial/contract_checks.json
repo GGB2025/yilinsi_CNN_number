@@ -1,6 +1,0 @@
-{
-  "parameter_count": 10174,
-  "bit_exact_zero_fullscale_corner_impulses": true,
-  "floor_7_to_3_ignores_last_row_col": true,
-  "baseline_unchanged_files": 726
-}

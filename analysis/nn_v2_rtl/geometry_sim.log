@@ -1,2 +1,0 @@
-PASS frame-buffer SMALL_TILES=0 geometry: 3 stable frames, measured RAW32/AXI128 length, short-frame rejection/recovery
-rtl/nn/tb_frame_geometry_nn.v:26: $finish called at 37920000 (1ps)

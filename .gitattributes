@@ -1,7 +1,7 @@
-# Source, fixtures and ROMs are byte-hashed by the FPGA release gate.
+# Keep embedded models, test fixtures and published binaries byte-exact.
 * -text
-*.jpg binary
 *.png binary
-*.pt binary
-*.npz binary
-*.pickle binary
+*.ico binary
+*.bin binary
+*.exe binary
+*.zip binary

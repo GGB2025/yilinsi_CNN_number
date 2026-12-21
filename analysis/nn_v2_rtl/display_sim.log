@@ -1,2 +1,0 @@
-PASS HDMI original-color; 4838400 pixels exact across 0/1/3/10/1/1/0, independent sync-BRAM slots, 112x112 at320+128k/y12, transparent gaps, no corner, VS/publish collision and midframe backpressure/no tearing; ROI/red labels/percent preserved
-rtl/nn/tb_nn_display.v:122: $finish called at 48585990000 (1ps)

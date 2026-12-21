@@ -1,53 +1,30 @@
-# yilinsi_CNN_number
+# 手写数字识别演示软件
 
-**Windows 手写识别演示**　[下载便携版 ZIP](https://github.com/GGB2025/yilinsi_CNN_number/raw/refs/heads/CNN_number_software/software/CNN_Number_%E4%BE%BF%E6%90%BA%E7%89%88.zip) · [软件源码与构建说明](software/) · [30 个样本的验证报告](software/验证报告.md)
+[**下载 Windows 便携版 ZIP**](https://github.com/GGB2025/yilinsi_CNN_number/raw/refs/heads/CNN_number_software/software/CNN_Number_%E4%BE%BF%E6%90%BA%E7%89%88.zip) · [现场演示说明](software/现场演示说明.txt) · [验证报告](software/验证报告.md) · [源码与构建说明](software/README.md)
 
-解压后双击 `CNN_Number.exe`，用鼠标写一个数字，按 **Tab** 比较 CNN 与人工固定卷积核，按 **F11** 全屏。
+在同一张手写数字上对比 **CNN** 和 **人工固定卷积核**。程序内置模型、十个标准数字原型和 30 个示例，支持离线运行。
 
-用 Efinix Titanium Ti60F225 在 FPGA 上识别手写数字。摄像头图像经过 DDR3 帧缓存、分块背景估计和连通域定位，生成 28×28 二值输入。V2 INT8 CNN 逐框推理，HDMI 在每个框旁显示红色数字和置信度，顶部同时展示最多 10 个实际输入。
+在装有 .NET Framework 4.8 的 Windows 10 或 11 上解压，双击 `CNN_Number.exe`。在左侧写一个数字，松笔后自动识别。按 **Tab** 切换方法，画布会保留当前笔迹。
 
-**第一次接手请先读 [项目开发过程与训练复现](doc/DEVELOPMENT.md)**。文档记录了 200 张实拍图的划分、5 张坏图的处理、V1 的 7 个错例、V2 的训练和量化、验证结果，以及从 Python 导出到 RTL 的步骤。
+![同一张手写输入下，CNN 与人工固定卷积核的预测结果](software/src/contrast.png)
 
-## 五分钟复核
+## 现场演示
 
-在仓库根目录运行。只需要 Python 和 NumPy，无需安装 PyTorch、下载 MNIST 或连接开发板。
+1. 选择「实拍 A」并按数字键 **2**。CNN 预测为 2，人工核匹配到原型 9。
+2. 按 **Enter** 播放数据流。CNN 有 9 个阶段，人工核有 4 个阶段。用空格暂停，左右键逐步查看。
+3. 点击特征图中的像素，查看 3×3 输入、卷积核和计算结果。点击分类得分，查看对应的特征贡献或原型匹配。
+4. 按 **F11** 进入全屏，按 **Esc** 返回。写下一位前按 **C** 清空。
+
+| CNN 的学习特征 | 人工核的方向边缘 |
+| --- | --- |
+| ![CNN 卷积特征图](software/src/home.png) | ![八个固定方向核](software/src/manual.png) |
+
+在内置的 30 个演示样本中，CNN 最高分命中 30 个，其中 1 个低于拒识阈值。人工固定卷积核命中 14 个。详见[逐样本记录](software/src/comparison.csv)。
+
+## 获取软件源码
 
 ```bash
-git clone https://github.com/GGB2025/yilinsi_CNN_number.git
-cd yilinsi_CNN_number
-python -m pip install numpy
-python nn_train/exp_v2_spatial/verify_release.py --mnist
+git clone --branch CNN_number_software --single-branch --depth 1 https://github.com/GGB2025/yilinsi_CNN_number.git
 ```
 
-脚本检查原图哈希、数据划分、14 个权重与参数 ROM、20 组 Golden 的 690,920 个整数值，并重新计算实拍和 MNIST 测试集的 logits 和 margin。省略 `--mnist` 可只跑实拍与 Golden。
-
-| 离线指标 | V1 INT8 | V2 INT8 |
-|---|---:|---:|
-| MNIST 统一预处理后 | 97.70% | 98.49% |
-| 实拍独立测试 | 53/60 | 60/60 |
-| 实拍启用各版拒识后 | 48/49 | 58/58 |
-
-实拍样本量有限。分块前端在原始分辨率稳态下正确 60/60，在等比缩小并补白到 1920×1080 的模拟场景下仅正确 23/60。详见[输入尺寸和首帧限制](doc/DEVELOPMENT.md#部署差异与下一步)。尚无本版实物板准确率结论。
-
-![V2 实拍输入，按类别排列，黄色为独立测试，红框为排除样本](nn_train/exp_v2_spatial/preview_real_28x28_v2.png)
-
-## 代码与数据
-
-| 方向 | 入口 |
-|---|---|
-| 数据 | [200 张手写原图](nn_train/real_photos/) · [分组与哈希](nn_train/exp_v2_spatial/real_manifest.json) · [排除原因](nn_train/quality_exclusions.json) |
-| 训练 | [V1 基线](nn_train/REPORT_zh.md) · [V2 训练代码](nn_train/exp_v2_spatial/train.py) · [模型定义](nn_train/exp_v2_spatial/model.py) · [各轮训练记录](nn_train/exp_v2_spatial/training_history.json) |
-| 评估 | [V2 报告与混淆矩阵](nn_train/exp_v2_spatial/REPORT_V2.md) · [整数推理](nn_train/exp_v2_spatial/integer_infer.py) · [分块前端复核](nn_train/exp_v2_block_frontend/results.json) |
-| 硬件 | [工程入口](ti60f225_oob.xml) · [顶层](rtl/ti60f225_oob_top.v) · [推理核](rtl/nn/nn_digit_accel.v) · [权重](rtl/nn/weights/) · [Golden](rtl/nn/sim_golden/) |
-| 验收 | [完整时序与资源报告](analysis/nn_hdmi_topstrip_20261217/REPORT.md) · [构建脚本](tools/build_nn.ps1) |
-
-## FPGA 工程
-
-Efinity 2025.1 上次完整布局布线结果为 35,940/60,800 XLR、185/256 Memory、13/160 DSP。140 MHz HDMI 域 Setup +0.808 ns，Hold +0.026 ns。工程固定连续识别，C=12。副屏和按键已退出活动设计。
-
-```powershell
-python tools/nn_verify_project.py
-powershell -NoProfile -ExecutionPolicy Bypass -File tools/build_nn.ps1 -EfinityHome D:/yilinsi_software
-```
-
-第一条检查已归档的回归证据和源码哈希。第二条需要本机 Efinity、Icarus 和 pyslang，安装说明见开发记录。构建目录、位流、仿真器和 MNIST 下载缓存不进入 Git。Efinix 及第三方文件保留原有版权声明和使用条款。
+进入 [software/](software/) 查看可执行文件和便携包。C# 源码、模型资源与验证脚本位于 [software/src/](software/src/)。

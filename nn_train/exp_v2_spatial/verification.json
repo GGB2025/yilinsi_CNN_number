@@ -1,9 +1,0 @@
-{
-  "all_10060_inputs_every_layer_numpy_torch_int64_qat": "bit-exact",
-  "floor_pool_7_to_3": "passed",
-  "MAC_product_margin_int32": "proven worst-case bounds per output in quantization.json",
-  "split_duplicates_exclusions": "identical V1;135 train/60 test;no test optimizer/calibration/threshold use",
-  "integrity": "V1 originals and protected files unchanged",
-  "pure_numpy": "inference activations and arithmetic int32, weights int8; no torch/float/int64",
-  "candidate_mem_golden_roundtrip": "passed"
-}

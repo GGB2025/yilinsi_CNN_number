@@ -1,2 +1,0 @@
-PASS preproc 3/3 frames, 17760+11904 pixels exact: RGB gray, previous-frame32 means + exact bilinear, partial edge tiles, offset ROI/global coords, first-frame default, close+dilate, frame threshold atomic
-rtl/nn/tb_digit_binarize_preproc.v:42: $finish called at 616360000 (1ps)
