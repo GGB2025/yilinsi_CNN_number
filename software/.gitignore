@@ -1,0 +1,6 @@
+/src/staged/
+/src/manual_test.bin
+/src/*.png
+!/src/home.png
+!/src/manual.png
+!/src/contrast.png
