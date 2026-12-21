@@ -1,5 +1,9 @@
 # yilinsi_CNN_number
 
+**Windows 手写识别演示**　[下载便携版 ZIP](https://github.com/GGB2025/yilinsi_CNN_number/raw/refs/heads/CNN_number_software/software/CNN_Number_%E4%BE%BF%E6%90%BA%E7%89%88.zip) · [软件源码与构建说明](software/) · [30 个样本的验证报告](software/验证报告.md)
+
+解压后双击 `CNN_Number.exe`，用鼠标写一个数字，按 **Tab** 比较 CNN 与人工固定卷积核，按 **F11** 全屏。
+
 用 Efinix Titanium Ti60F225 在 FPGA 上识别手写数字。摄像头图像经过 DDR3 帧缓存、分块背景估计和连通域定位，生成 28×28 二值输入。V2 INT8 CNN 逐框推理，HDMI 在每个框旁显示红色数字和置信度，顶部同时展示最多 10 个实际输入。
 
 **第一次接手请先读 [项目开发过程与训练复现](doc/DEVELOPMENT.md)**。文档记录了 200 张实拍图的划分、5 张坏图的处理、V1 的 7 个错例、V2 的训练和量化、验证结果，以及从 Python 导出到 RTL 的步骤。

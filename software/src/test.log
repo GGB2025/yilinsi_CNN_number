@@ -1,0 +1,5 @@
+PASS 20/20 Golden, 690920 int32 values, classes & margins; 10/10 MNIST demo cases; confidence boundaries
+PASS drawn seven, margin 48003, score 99
+PASS 300 FC contribution sums, feature/channel/score navigation, start/pause
+PASS dual predictions, 30 shared inputs, manual kernels, 9 regions, 10 prototypes, switches, three speeds, hand input and both timelines. Top1: CNN 30/30, fixed 14/30
+PASS clear, undo, 30 sample selections and rendering
